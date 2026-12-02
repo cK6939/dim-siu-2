@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Catalog — Island Alchemist</title>
+  <meta name="description" content="Browse one-of-a-kind pre-loved kids' items. Filter by category, age/size, and condition grade. Free shipping over HK$200." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✿</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600&family=Noto+Sans+TC:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body data-page="catalog">
+  <div id="site-header"></div>
+
+  <div class="page">
+    <div class="page-head">
+      <h1 data-i18n="cat.title"></h1>
+      <p data-i18n="cat.sub"></p>
+    </div>
+
+    <div class="filter-bar" id="filter-bar">
+      <div class="filter-group">
+        <label for="f-cat" data-i18n="cat.filter_cat"></label>
+        <select id="f-cat"></select>
+      </div>
+      <div class="filter-group">
+        <label for="f-size" data-i18n="cat.filter_size"></label>
+        <select id="f-size"></select>
+      </div>
+      <div class="filter-group">
+        <label for="f-grade" data-i18n="cat.filter_grade"></label>
+        <select id="f-grade"></select>
+      </div>
+      <button class="btn btn-secondary btn-small" id="reset-filters" data-i18n="cat.reset"></button>
+      <span class="item-count" id="catalog-count"></span>
+    </div>
+
+    <div class="grid grid-3" id="catalog-grid"></div>
+  </div>
+
+  <div id="drawer-root"></div>
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/items.js"></script>
+  <script src="js/catalog.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

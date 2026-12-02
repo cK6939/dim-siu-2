@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Island Alchemist</title>
+  <meta name="description" content="Get in touch with Island Alchemist: islandalchemisthk@gmail.com — sizing questions, bundle requests, or items to sell." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✿</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600&family=Noto+Sans+TC:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body data-page="contact">
+  <div id="site-header"></div>
+
+  <div class="page">
+    <div class="page-head">
+      <h1 data-i18n="ct.title"></h1>
+      <p data-i18n="ct.sub"></p>
+    </div>
+
+    <section>
+      <h2 class="section-title" data-i18n="ct.card_t"></h2>
+      <div class="card" style="max-width:46rem">
+        <p data-i18n="ct.card_d"></p>
+        <p style="margin-top:1rem">
+          <a class="btn btn-terra" href="mailto:islandalchemisthk@gmail.com" data-i18n="ct.email_btn"></a>
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="section-title" data-i18n="ct.form_t"></h2>
+      <div class="form-card" style="max-width:46rem">
+        <form id="contact-form" novalidate>
+          <div class="field">
+            <label for="cm-name" data-i18n="ct.form_name"></label>
+            <input id="cm-name" placeholder="" data-i18n-ph="c.name_ph" />
+          </div>
+          <div class="field">
+            <label for="cm-contact" data-i18n="c.contact"></label>
+            <input id="cm-contact" placeholder="" data-i18n-ph="c.contact_ph" />
+          </div>
+          <div class="field">
+            <label for="cm-msg" data-i18n="ct.msg"></label>
+            <textarea id="cm-msg" data-i18n-ph="ct.msg_ph"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">📨 <span data-i18n="ct.send"></span></button>
+          <p class="form-note" data-i18n="ct.send_note"></p>
+          <p class="success-msg" id="contact-success" data-i18n="c.success"></p>
+        </form>
+      </div>
+    </section>
+  </div>
+
+  <div id="drawer-root"></div>
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/items.js"></script>
+  <script src="js/catalog.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

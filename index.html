@@ -3,133 +3,79 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>dim-siu-2 — Brightwater AI Masterclass</title>
-  <meta name="description" content="A site built and maintained by the Pi coding agent in the Brightwater AI Masterclass." />
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🥟</text></svg>" />
-  <style>
-    :root {
-      --bg: #0f1115;
-      --fg: #e8eaf0;
-      --muted: #9aa3b2;
-      --accent: #7c9cff;
-      --card: #171a21;
-      --border: #262b36;
-    }
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    body {
-      background: var(--bg);
-      color: var(--fg);
-      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      line-height: 1.6;
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-    }
-    header {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      max-width: 880px;
-      width: 100%;
-      margin: 0 auto;
-      padding: 1.25rem 1.5rem;
-      border-bottom: 1px solid var(--border);
-    }
-    header .logo { font-weight: 700; letter-spacing: 0.02em; }
-    header .logo span { color: var(--accent); }
-    header a.gh {
-      color: var(--muted);
-      text-decoration: none;
-      font-size: 0.9rem;
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 0.4rem 0.8rem;
-      transition: color 0.2s, border-color 0.2s;
-    }
-    header a.gh:hover { color: var(--fg); border-color: var(--accent); }
-    main {
-      flex: 1;
-      max-width: 880px;
-      width: 100%;
-      margin: 0 auto;
-      padding: 4rem 1.5rem 3rem;
-    }
-    .badge {
-      display: inline-block;
-      font-size: 0.75rem;
-      color: var(--accent);
-      border: 1px solid var(--accent);
-      border-radius: 999px;
-      padding: 0.2rem 0.75rem;
-      margin-bottom: 1.5rem;
-    }
-    h1 {
-      font-size: clamp(2rem, 5vw, 3.25rem);
-      line-height: 1.15;
-      margin-bottom: 1rem;
-    }
-    h1 em { color: var(--accent); font-style: normal; }
-    .lede {
-      font-size: 1.1rem;
-      color: var(--muted);
-      max-width: 40rem;
-      margin-bottom: 2.5rem;
-    }
-    .cards {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 1rem;
-    }
-    .card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 1.25rem 1.35rem;
-    }
-    .card h2 { font-size: 1rem; margin-bottom: 0.35rem; }
-    .card p { font-size: 0.9rem; color: var(--muted); }
-    footer {
-      max-width: 880px;
-      margin: 0 auto;
-      width: 100%;
-      padding: 1.25rem 1.5rem;
-      border-top: 1px solid var(--border);
-      color: var(--muted);
-      font-size: 0.85rem;
-    }
-    footer a { color: var(--muted); }
-    footer a:hover { color: var(--accent); }
-  </style>
+  <title>Island Alchemist — Pre-loved kids' items · Hong Kong</title>
+  <meta name="description" content="Quality pre-loved children's clothing and items in Hong Kong. Free shipping over HK$200. Little things to make a Change." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✿</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600&family=Noto+Sans+TC:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
 </head>
-<body>
-  <header>
-    <div class="logo">dim<span>.</span>siu<span>.</span>2</div>
-    <a class="gh" href="https://github.com/cK6939/dim-siu-2">GitHub ↗</a>
-  </header>
-  <main>
-    <span class="badge">Brightwater AI Masterclass</span>
-    <h1>A site built — and kept running — by an <em>AI coding agent</em>.</h1>
-    <p class="lede">
-      This is <strong>dim-siu-2</strong>: every commit you see was written, reviewed,
-      and deployed by Pi, a coding agent working under human supervision.
-    </p>
-    <div class="cards">
-      <div class="card">
-        <h2>🛠 Built by Pi</h2>
-        <p>The Pi coding agent plans, writes, and commits the code you're looking at.</p>
+<body data-page="home">
+  <div id="site-header"></div>
+
+  <div class="page">
+    <!-- Hero -->
+    <section class="hero">
+      <span class="float-emoji e1">🧸</span>
+      <span class="float-emoji e2">🌿</span>
+      <span class="float-emoji e3">🍼</span>
+      <span class="badge-usp" data-i18n="h.hero_badge"></span>
+      <h1 data-i18n="h.hero_title"></h1>
+      <p class="lede" data-i18n="h.hero_lede"></p>
+      <a class="btn btn-primary" href="catalog.html" data-i18n="h.hero_cta"></a>
+      &nbsp;
+      <a class="btn btn-secondary" href="how-to-buy.html" data-i18n="h.hero_cta2"></a>
+    </section>
+
+    <!-- Featured items -->
+    <section>
+      <h2 class="section-title" data-i18n="h.featured_title"></h2>
+      <div class="grid grid-3" id="featured-grid"></div>
+      <p style="margin-top:1.2rem"><a href="catalog.html" data-i18n="h.featured_link"></a></p>
+    </section>
+
+    <!-- Value pillars -->
+    <section>
+      <h2 class="section-title" data-i18n="h.pillars_title"></h2>
+      <div class="grid grid-3">
+        <div class="card">
+          <span class="icon">🔍</span>
+          <h3 data-i18n="h.p1t"></h3>
+          <p data-i18n="h.p1d"></p>
+        </div>
+        <div class="card">
+          <span class="icon">🌱</span>
+          <h3 data-i18n="h.p2t"></h3>
+          <p data-i18n="h.p2d"></p>
+        </div>
+        <div class="card">
+          <span class="icon">🚚</span>
+          <h3 data-i18n="h.p3t"></h3>
+          <p data-i18n="h.p3d"></p>
+        </div>
       </div>
-      <div class="card">
-        <h2>🚀 Deployed on push</h2>
-        <p>Every push to GitHub ships automatically to production through Vercel.</p>
+    </section>
+
+    <!-- Mini how-it-works -->
+    <section>
+      <h2 class="section-title" data-i18n="h.how_title"></h2>
+      <div class="grid grid-3">
+        <div class="card"><div class="step-num">1</div><h3 data-i18n="h.s1t"></h3><p data-i18n="h.s1d"></p></div>
+        <div class="card"><div class="step-num">2</div><h3 data-i18n="h.s2t"></h3><p data-i18n="h.s2d"></p></div>
+        <div class="card"><div class="step-num">3</div><h3 data-i18n="h.s3t"></h3><p data-i18n="h.s3d"></p></div>
       </div>
-      <div class="card">
-        <h2>🎓 Masterclass demo</h2>
-        <p>Created live in the Brightwater AI Masterclass as a working example.</p>
-      </div>
-    </div>
-  </main>
-  <footer>
-    © 2026 · <a href="https://github.com/cK6939/dim-siu-2">github.com/cK6939/dim-siu-2</a>
-  </footer>
+      <p style="margin-top:1.2rem"><a href="how-to-buy.html" data-i18n="h.how_link"></a></p>
+    </section>
+  </div>
+
+  <div id="drawer-root"></div>
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/items.js"></script>
+  <script src="js/catalog.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/main.js"></script>
 </body>
 </html>
