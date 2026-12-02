@@ -33,7 +33,22 @@ Everything in this file either summarises it or records new decisions made durin
 
 ## Decisions We've Made
 
-### 1. Contact channels — email only for now (Decided at kickoff)
+### 1. Payment methods (Decided at kickoff)
+- After a parent sends their inquiry list, they can pay by:
+  - **Bank transfer**
+  - **PayMe**
+  - **FPS** (Faster Payment System)
+- This must be written on the **How to Buy** page (Step 4: Confirm & Receive) and the **Shipping & FAQ** section, so parents know payment happens *after* the inquiry — no online payment on the site itself.
+
+### 4. Domain name (Decided)
+- The user **already owns `islandalchemisthk.com`** and wants it connected to the site.
+- Goal: visitors typing the domain see the live site instead of the temporary `dim-siu-2.vercel.app` address.
+- Action: connect the domain through Vercel and point the domain's DNS settings at Vercel (needs one step in the place where the domain was bought).
+
+### 3. No social media links (Decided)
+- The site will **not** link to Instagram/Facebook — none exist for now. Social links can be added later without redesigning anything.
+
+### 2. Contact channels — email only for now (Decided at kickoff)
 - The site will show **email** (`islandalchemisthk@gmail.com`) as the only contact method, including tap-to-email buttons.
 - **WhatsApp was considered and deliberately left out for now.** The user may add a WhatsApp button in the future, so we'll design so a WhatsApp button can be slotted in easily later (e.g., in the contact card, footer, and cart success message).
 
@@ -41,7 +56,5 @@ Everything in this file either summarises it or records new decisions made durin
 
 ## Open Questions
 
-- Which payment methods should the "How to Buy" and FAQ pages mention (e.g., bank transfer, PayMe, cash on delivery)?
-- Are there social media pages (Instagram, Facebook) to link from the site?
 - How will new items be added to the catalog over time, and who does it?
 - Where will this site actually live — does it replace the current demo site on this project's hosting?
